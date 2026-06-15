@@ -5,6 +5,9 @@ import ssrPlugin from 'vite-ssr-components/plugin'
 import agents from 'agents/vite'
 
 export default defineConfig({
+  server: {
+    host: true
+  },
   build: {
     minify: true
   },
